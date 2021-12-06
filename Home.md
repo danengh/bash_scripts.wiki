@@ -11,7 +11,7 @@ Devices in the HST Jamf Server which have not checked in or updated inventory in
 - [Stage 1](#comp-stage-1)
 - [Stage 2](#comp-stage-2)
 - [Stage 3](#comp-stage-3)
-- [Stage 4](#comp-stage-4)
+- <a href="comp-stage-4">Stage 4</a>
 - [Mobile Device Reports](#mobile-device-reports)
 
 ## Computer Reports {#computer-reports}
@@ -99,7 +99,7 @@ Reach out the last known user of these devices to determine if they are still in
 --Devices which are lost or stolen: Follow the lost and stolen device procedure
 ```
 
-### [Stage 4] No device check-in 269-300 days {#comp-stage-4}
+<h3 id="#comp-stage-4">[Stage 4] No device check-in 269-300 days</h>
 * Criteria
 * Last Check-in more than 269 days ago
 * Last Check-in less than 300 days ago
