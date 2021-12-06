@@ -5,7 +5,7 @@
 Devices in the HST Jamf Server which have not checked in or updated inventory in more than 270 days need to be locked and reported as part of compliance. Automated reports have been set up in the server to check for these devices and then send tickets to TDX and other parties as needed.
 
 <h1 id="table-of-contents">Table of Contents</h1>
-- [Overview](#overview)
+- <a href="#overview">Overview</a>
 - [Table of Contents](#table-of-contents)
 - [Computer Reports](#computer-reports)
 - [Stage 1](#comp-stage-1)
